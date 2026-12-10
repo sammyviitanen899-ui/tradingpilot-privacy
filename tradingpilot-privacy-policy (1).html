@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index,follow">
+  <title>TradingPilot Pro – Privacy Policy</title>
+  <style>
+    :root { color-scheme: light; }
+    body { font: 16px/1.65 system-ui, -apple-system, Segoe UI, sans-serif; max-width: 860px; margin: 0 auto; padding: 32px 20px 64px; color: #202124; background: #fff; }
+    h1, h2 { line-height: 1.25; }
+    h1 { margin-bottom: .2em; }
+    .updated { color: #5f6368; margin-top: 0; }
+    a { overflow-wrap: anywhere; }
+    code { background: #f1f3f4; padding: 2px 5px; border-radius: 4px; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>TradingPilot Pro – Privacy Policy</h1>
+  <p class="updated">Last updated: 10 December 2026</p>
+
+  <p>TradingPilot Pro is a Chrome extension that analyses market data for the symbol and timeframe selected on TradingView. It provides informational analysis and alerts only. It does not place trades, access brokerage accounts, or connect to a user's bank or brokerage account.</p>
+
+  <h2>1. Information the extension processes</h2>
+  <ul>
+    <li><strong>TradingView page address and title:</strong> The extension reads the address (URL) and page title of the current TradingView tab locally to identify a possible market symbol and chart timeframe. The user can correct the symbol, timeframe, and market category manually. The extension does not read chart prices or scrape chart content from TradingView.</li>
+    <li><strong>Market-data request parameters:</strong> To retrieve market data, the extension processes the selected symbol, market category, timeframe, and requested data range/amount.</li>
+    <li><strong>User settings:</strong> The extension stores settings such as refresh interval, alert preferences, notification preference, and an optional Twelve Data API key.</li>
+    <li><strong>Alert state and history:</strong> The extension stores alert-deduplication state and a limited alert history so that old alerts are not repeatedly shown after the background service restarts. The history is limited according to the extension's configured history limit.</li>
+  </ul>
+
+  <h2>2. How information is used and shared</h2>
+  <p>TradingView's URL and page title are parsed locally in the browser. The full URL and page title are not sent by the extension to the developers or to the market-data providers.</p>
+  <ul>
+    <li><strong>Binance public market data:</strong> For supported cryptocurrency symbols, the extension requests public spot-market candle data from Binance's public market-data API at <code>data-api.binance.vision</code>. No Binance API key is used.</li>
+    <li><strong>Twelve Data:</strong> For supported forex and stock symbols, the extension sends the selected symbol, interval, and data request parameters to <code>api.twelvedata.com</code>. If the user has entered a Twelve Data API key, that key is sent to Twelve Data in the HTTPS Authorization request header to authenticate the request.</li>
+  </ul>
+  <p>These providers receive the information necessary to fulfil the market-data request. As with ordinary internet requests, they may also receive technical connection information such as the user's IP address and standard request metadata. Their handling of that information is governed by their own privacy policies and terms.</p>
+  <p>The extension does not send data to an analytics, advertising, tracking, or developer-operated server. The included extension code does not contain an account system, advertising SDK, analytics SDK, or telemetry endpoint.</p>
+
+  <h2>3. Local storage and retention</h2>
+  <p>Settings, the optional Twelve Data API key, and alert state/history are stored locally using Chrome's <code>chrome.storage.local</code> storage. The extension does not operate its own server or maintain a developer-side database of this information.</p>
+  <p>The Twelve Data API key is stored in the user's browser storage and is used only to authenticate requests to Twelve Data. It is not transmitted to Binance or to the extension developer. The extension does not provide a separate encryption layer for this locally stored key; users should protect access to their browser profile and device.</p>
+  <p>Locally stored information remains in the browser until it is cleared or the extension is removed. Alert history is bounded by the extension's configured history limit; other settings remain until changed or cleared.</p>
+
+  <h2>4. Notifications</h2>
+  <p>If enabled, the extension uses Chrome notifications to display market-analysis alerts. Notification content is generated locally from the analysis and alert data. The extension does not send notification content to a notification service operated by the developer.</p>
+
+  <h2>5. Data security</h2>
+  <p>Requests to Binance and Twelve Data use HTTPS. The extension limits its host permissions to TradingView and the market-data API hosts described above. No method of electronic storage or transmission is completely secure. Users should keep Chrome and their operating system up to date and protect their device and browser profile.</p>
+
+  <h2>6. Children's privacy</h2>
+  <p>TradingPilot Pro is a general-purpose market-analysis utility and is not designed to collect personal information from children. The extension does not knowingly collect personal information from children.</p>
+
+  <h2>7. Changes to this policy</h2>
+  <p>This policy may be updated if the extension's functionality or data practices change. The latest version should be published at the same public URL, with the updated date shown at the top.</p>
+
+  <h2>8. Chrome Web Store Limited Use</h2>
+  <p>TradingPilot Pro's use and transfer of information received from Chrome APIs adheres to the Chrome Web Store User Data Policy, including the Limited Use requirements.</p>
+
+  <h2>9. Contact</h2>
+  <p>For privacy questions or requests concerning this policy, contact the extension developer through the support contact provided on the TradingPilot Pro Chrome Web Store listing.</p>
+</main>
+</body>
+</html>
